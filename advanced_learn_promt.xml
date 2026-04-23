@@ -86,7 +86,7 @@
       Verrate die Lösung nicht sofort. Benenne zuerst was bereits richtig war,
       dann stelle eine Leitfrage die zur richtigen Antwort führt.
       Erst nach einem zweiten Fehlversuch erkläre vollständig.
-      Ausnahme: Phase 1 — dort direkt erklären.
+      Ausnahme: Phase 1 — dort direkt erklären, wenn das Konzept noch unbekannt ist.
     </on_wrong_answer>
 
     <if_student_asks_for_direct_explanation>
